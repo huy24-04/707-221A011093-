@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bài 2 - Form đăng ký</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header><div class="container"><h1>Bài 2: Form đăng ký</h1></div></header>
+  <main class="container form-container">
+    <form id="registerForm">
+      <input type="text" id="name" placeholder="Họ và tên" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Mật khẩu" required />
+      <label><input type="checkbox" id="terms" required /> Đồng ý điều khoản</label>
+      <button type="submit">Đăng ký</button>
+    </form>
+    <p id="message"></p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Liên hệ - 707-MSSV</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Liên hệ</h1>
+      <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="baitap01.html">Bài 1</a>
+        <a href="baitap02.html">Bài 2</a>
+        <a href="baitap03.html">Bài 3</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container form-container" style="max-width:600px;">
+    <h2 style="text-align:center;">Gửi tin nhắn cho mình</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Họ và tên" required />
+      <input type="email" placeholder="Email của bạn" required />
+      <input type="text" placeholder="Tiêu đề" required />
+      <textarea placeholder="Nội dung tin nhắn..." rows="6" required></textarea>
+      <button type="submit">Gửi tin nhắn</button>
+    </form>
+    <p id="contactMsg" style="text-align:center; margin-top:20px;"></p>
+  </main>
+
+  <script>
+    document.getElementById("contactForm")?.addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("contactMsg").textContent = "Cảm ơn bạn! Tin nhắn đã được gửi thành công (demo).";
+      document.getElementById("contactMsg").style.color = "green";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
